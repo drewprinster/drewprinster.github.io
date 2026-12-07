@@ -20,10 +20,11 @@ I approach this goal with the following agenda:
   </a>
 </figure>
 
-1. **[Statistical Uncertainty Quantification:](#uq-shift)** I contribute to a foundation for AI uncertainty quantificiation, for example by extending conformal prediction to arbitrary data shifts and those induced by AI agents.
+0. **[Statistical Uncertainty Quantification:](#uq-shift)** I contribute to a foundation for AI uncertainty quantificiation, for example by extending conformal prediction to arbitrary data shifts and those induced by AI agents.
 1. **[AI Control:](#ai-control)** Building on this bedrock, I work on methods to provably enforce stakeholders' safety constraints on AI agent behaviors, even as they advance in capabilities.
-1. **[AI Monitoring:](#ai-monitoring)** To audit conditions required for safety assurances, I develop sequential hypothesis testing tools for system monitoring. 
-1. **[Human-AI Teaming:](#human-ai-teaming)** To better understand the constraints to regulate for in the first place, I collaborate with stakeholders in healthcare and biomedical research, and I study how to design systems for effective human-AI teams.
+2. **[AI Monitoring:](#ai-monitoring)** To audit conditions required for safety assurances, I develop sequential hypothesis testing tools for system monitoring. 
+3. **[Human-AI Teaming:](#human-ai-teaming)** To better understand the constraints to regulate for in the first place, I collaborate with stakeholders in healthcare and biomedical research, and I study how to design systems for effective human-AI teams.
+{: start="0"}
 
 
 <!-- My research aim is to improve the safety, reliability, and regulatability of AI and machine learning in consequential settings, especially healthcare and bioscience. To these ends, I mainly develop statistical tools (e.g., related to conformal prediction and hypothesis testing) for the design of trustworthy AI systems, safeguards, or auditing tools. For instance, I work on:
